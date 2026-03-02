@@ -1,0 +1,10 @@
+Confidence:0.5086952447891235, Doctor:
+Confidence:0.5034722089767456, Doctor:
+Confidence:0.5019329190254211, Doctor:
+Confidence:0.5132454633712769, Doctor:1
+Confidence:0.5303897857666016, Doctor:1
+Confidence:0.5092307925224304, Doctor:1
+Confidence:0.5088917016983032, Doctor:
+Confidence:0.511066198348999, Doctor:
+Confidence:0.5031536221504211, Doctor:
+Confidence:0.5122188925743103, Doctor:
